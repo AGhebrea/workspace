@@ -8,3 +8,4 @@
 - unicorn
 - objdump
 - readelf
+- pwngdb
