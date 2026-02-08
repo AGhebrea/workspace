@@ -1,0 +1,10 @@
+- python
+- python-qiling
+- python-venv
+- python-setuptools
+- gdb
+- rr
+- qiling
+- unicorn
+- objdump
+- readelf
