@@ -1,0 +1,9 @@
+[submodule "qiling-scripts"]
+	path = qiling-scripts
+	url = https://github.com/AGhebrea/qiling-scripts.git
+[submodule "gdbscripts"]
+	path = gdbscripts
+	url = https://github.com/AGhebrea/gdbscripts.git
+[submodule "scripts"]
+	path = scripts
+	url = https://github.com/AGhebrea/scripts.git
